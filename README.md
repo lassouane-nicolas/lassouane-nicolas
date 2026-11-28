@@ -48,7 +48,7 @@ SQL · SQLAlchemy
 | Project | Description |
 | :--- | :--- |
 | [PractiKcal](https://github.com/lassouane-nicolas/practikcal) | Nutrition tracking web application. |
-| [Code the Court](https://github.com/lassouane-nicolas/Code-the-Court) | Legal research project. |
+| [SocioJustice](https://github.com/lassouane-nicolas/sociojustice) | Full stack legal research application featuring multi-criteria search and dynamic filtering. |
 | [HBnB](https://github.com/lassouane-nicolas/holberton-hbnb) | Full stack web application with a Python REST API, authentication and database management. |
 | [Portfolio](https://github.com/lassouane-nicolas/portfolio) | Personal portfolio built with Django and Wagtail. |
 | [Simple Shell](https://github.com/lassouane-nicolas/holbertonschool-simple_shell) | Unix command interpreter written in C. |
