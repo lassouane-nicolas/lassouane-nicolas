@@ -1,10 +1,5 @@
-
-<h1 align="center">Nicolas Lassouane</h1>
-
-<h3 align="center">Full Stack & AI Developer</h3>
-
 <p align="center">
-  Software Development · Data · AI Integration
+  <img src="./banner.svg" alt="Nicolas Lassouane — Full Stack & AI Developer" width="100%">
 </p>
 
 <p align="center">
